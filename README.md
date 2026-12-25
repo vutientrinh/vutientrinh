@@ -23,10 +23,9 @@
 
 > *Reliable data, responsive APIs, and services that are easy to deploy.*
 
-I'm a Backend Software Engineer based in **Ho Chi Minh City**, with nearly 2 years of experience building services in **Java** and **Spring Boot**.
+I'm a Backend Software Engineer based in **Ho Chi Minh City**, with over 2 years of experience building services in **Java** and **Spring Boot**.
 
-
-- 💼 **Now:** Software Engineer at **WALA_ICT** since Jul 2025, working on multi-tenant SaaS, AI content pipelines and microservice deployments
+- 💼 **Now:** building a multi-tenant construction procurement SaaS; previously AI content pipelines and microservice deployments
 - 🧱 **Data integrity:** schemas and constraints that keep data consistent at the database level
 - ⚡ **Responsiveness:** long-running work moved into asynchronous processing so APIs stay fast
 - 🎓 **Education:** B.Sc. in Information Technology, HCMUTE (2021 – 2025)
